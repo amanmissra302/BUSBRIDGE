@@ -179,6 +179,7 @@ Rollback on Failure
 # Concurrency Testing
 
 A custom Node.js script using **Axios** and **Promise.all()** was created to simulate multiple concurrent booking requests.
+<img width="464" height="143" alt="Screenshot 2026-07-09 142832" src="https://github.com/user-attachments/assets/6ce56bc8-25a5-4c8d-9c96-3f4b86d6a324" />
 
 Result:
 
